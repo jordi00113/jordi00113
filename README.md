@@ -1,6 +1,6 @@
 # Hi there, I'm Jordi! 👋
 
-**Data Insights Consultant @ Tillit** *Passionate about bridging the gap between IT and Business* 😎
+**Business Intelligence Consultant @ Tillit** *Passionate about bridging the gap between IT and Business* 😎
 
 I'm a Data Shaper at heart, helping organizations turn complex data into actionable insights. Currently focusing on the intersection of modern data engineering, business intelligence, and the power of Generative AI.
 
