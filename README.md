@@ -17,6 +17,6 @@ I'm a Data Shaper at heart, helping organizations turn complex data into actiona
 
 ### 📫 Connect with me
 - 💼 [LinkedIn](https://www.linkedin.com/in/jordiperreman/)
-- 🌐 [Personal Website](https://jordiperreman.be)
+- 🌐 [Personal Website](https://jperreman.be)
 
 *"We tell it like it is" — Trust & Integrity in everything I build.*
