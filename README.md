@@ -11,7 +11,7 @@ I'm a Data Shaper at heart, helping organizations turn complex data into actiona
 - **Microsoft Stack:** Specializing in Azure, Power BI, and SQL to drive data maturity.
 
 ### 🧠 Interests & Skills
-- **Tech:** Python, SQL, Azure Data Factory, Power BI, DAX.
+- **Tech:** Databricks, DBT, Python, SQL, Azure Data Factory, Power BI, DAX.
 - **Business:** Strategy, Process Optimization, Stakeholder Management.
 - **Innovation:** AI-driven automation and Generative AI.
 
